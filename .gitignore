@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env*
+next-env.d.ts
+
+# raw source footage (the site uses the converted copies in public/media)
+portfolio_web/
+frames_*/
